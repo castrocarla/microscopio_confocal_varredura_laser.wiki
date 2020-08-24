@@ -1,1 +1,0 @@
-O objetivo desse projeto é criar um programa que faça as configurações ideais, para a aquisição de uma boa imagem no microscópio confocal de varredura a laser.
